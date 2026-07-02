@@ -1,0 +1,55 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and local caches
+*.log
+logs/
+.cache/
+.tmp/
+tmp/
+temp/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Build outputs
+dist/
+build/
+out/
+coverage/
+.next/
+.nuxt/
+
+# Package manager caches
+.npm/
+.pnpm-store/
+.yarn/
+!.yarn/patches/
+!.yarn/plugins/
+!.yarn/releases/
+!.yarn/sdks/
+!.yarn/versions/
+
+# Local experiment artifacts
+artifacts/
+captures/
+recordings/
+*.tmp
+*.bak
